@@ -1,4 +1,4 @@
-# First Machine Learning Classifier — Titanic Survival (InternCircle Project 04)
+# First Machine Learning Classifier — Titanic Survival 
 
 A decision-tree classifier (scikit-learn) that predicts Titanic survival from `pclass`, `sex`, `age`, `fare`,
 evaluated against a majority-class baseline.
